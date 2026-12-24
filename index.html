@@ -124,7 +124,7 @@ function fmt(n){return Math.round(n).toLocaleString('vi-VN')+'đ'}
 function k(n){return (n/1000)+'k'}
 function find(id){for(var i=0;i<MENU.length;i++)for(var j=0;j<MENU[i].items.length;j++)if(MENU[i].items[j].id===id)return {it:MENU[i].items[j],c:MENU[i]};return null}
 function sizeLb(it,i){return (it.sz||['M','L'])[i]}
-var ENDPOINT='https://script.google.com/macros/s/AKfycbz44m-rYgJR6Wwst5PuvR6u7-K0ZtFu15QnhYO0ZCaQqvsAmzdrBHhVciZyOX2tFkEF/exec';
+var ENDPOINT='https://script.google.com/macros/s/AKfycbz2qZPkQR-db68YcSqz1B-4JkEQC53Vo6KtmQMpqZxEyRyW94It37GnDmxyXsiYptlJ/exec';
 var KEY='vantra_customer_cart',cart=[],who='',table='',cid=null,busy=false,err='',sent=null,fixed=false,uid=0,cat=MENU[0].id,view='cart';
 try{var sv=JSON.parse(localStorage.getItem(KEY)||'null');if(sv&&sv.cart){cart=sv.cart;who=sv.who||'';table=sv.table||'';cart.forEach(function(l){l.id=++uid})}}catch(e){}
 try{var qp=new URLSearchParams(location.search).get('ban');if(qp){table=qp.slice(0,12);fixed=true}}catch(e){}
